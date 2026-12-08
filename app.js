@@ -1,5 +1,5 @@
 /**
- * Ninefold - PC Builder & Laptop Finder
+ * PC Builder - Build a PC & Find a Laptop
  * Author: Dipak Chakraborty
  * WhatsApp: 918420361178
  */
@@ -718,7 +718,7 @@
     var total = calculateTotal();
 
     var lines = [];
-    lines.push('Hi Dipak, I visited Ninefold and I want a quote for this PC build:');
+    lines.push('Hi Dipak, I visited PC Builder and I want a quote for this PC build:');
     lines.push('');
     lines.push('Processor: ' + (cpu ? cpu.name + ' (' + formatAdjustedINR(cpu.price) + ')' : 'Not selected'));
     lines.push('Graphics Card: ' + (gpu ? gpu.name + ' (' + formatAdjustedINR(gpu.price) + ')' : 'Not selected'));
@@ -813,7 +813,7 @@
     var price = calculateLaptopPrice();
 
     var lines = [];
-    lines.push('Hi Dipak, I visited Ninefold and I want a quote for this laptop:');
+    lines.push('Hi Dipak, I visited PC Builder and I want a quote for this laptop:');
     lines.push('');
     lines.push('Brand: ' + brand.name);
     lines.push('Processor: ' + cpu.name);
@@ -859,7 +859,7 @@
     errorEl.textContent = '';
 
     var lines = [];
-    lines.push('Hi Dipak, I visited Ninefold and I need help choosing a computer.');
+    lines.push('Hi Dipak, I visited PC Builder and I need help choosing a computer.');
     lines.push('');
     lines.push('Name: ' + name);
     lines.push('Looking for: ' + need);
@@ -873,6 +873,57 @@
 
     var url = waLink(lines.join('\n'));
     window.open(url, '_blank', 'noopener');
+  }
+
+  // -------------------------
+  // THEME (DARK / LIGHT)
+  // -------------------------
+  function getStoredTheme() {
+    try {
+      var stored = localStorage.getItem('pcbuilder-theme');
+      return (stored === 'light' || stored === 'dark') ? stored : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#0F1513' : '#1a6b52');
+
+    var btn = $('themeToggle');
+    if (btn) {
+      var next = theme === 'dark' ? 'light' : 'dark';
+      btn.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+      btn.setAttribute('title', 'Switch to ' + next + ' mode');
+      btn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+    }
+  }
+
+  function setupTheme() {
+    var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+    var saved = getStoredTheme();
+    applyTheme(saved || (media && media.matches ? 'dark' : 'light'));
+
+    var btn = $('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', function () {
+        var current = document.documentElement.getAttribute('data-theme');
+        var next = current === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+        try { localStorage.setItem('pcbuilder-theme', next); } catch (e) {}
+      });
+    }
+
+    if (media) {
+      var onSystemThemeChange = function (e) {
+        if (!getStoredTheme()) applyTheme(e.matches ? 'dark' : 'light');
+      };
+      if (media.addEventListener) media.addEventListener('change', onSystemThemeChange);
+      else if (media.addListener) media.addListener(onSystemThemeChange);
+    }
   }
 
   // -------------------------
@@ -1081,6 +1132,7 @@
 
   function init() {
     setFooterYear();
+    setupTheme();
     setupNav();
     setupSmoothAnchors();
     bindEvents();
