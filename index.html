@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ninefold - Build your dream PC or pick the perfect laptop. Honest guidance, Indian market prices, and personal help on WhatsApp. By Dipak Chakraborty.">
+  <meta name="author" content="Dipak Chakraborty">
+  <meta name="theme-color" content="#1a6b52">
+  <meta property="og:title" content="PC Builder | Build Your PC or Find Your Laptop">
+  <meta property="og:description" content="Pick PC parts or a laptop that fits your needs. Get a clear estimate and personal help on WhatsApp.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='12' height='12' rx='3' fill='%231a6b52'/%3E%3Crect x='18' y='2' width='12' height='12' rx='3' fill='%231a6b52' fill-opacity='0.35'/%3E%3Crect x='2' y='18' width='12' height='12' rx='3' fill='%231a6b52' fill-opacity='0.35'/%3E%3Crect x='18' y='18' width='12' height='12' rx='3' fill='%23D97745'/%3E%3C/svg%3E">
+  <title>PC Builder | Build Your PC or Find Your Laptop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Ninefold home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="12" height="12" rx="3" fill="#1a6b52"/>
+            <rect x="18" y="2" width="12" height="12" rx="3" fill="#1a6b52" fill-opacity="0.35"/>
+            <rect x="2" y="18" width="12" height="12" rx="3" fill="#1a6b52" fill-opacity="0.35"/>
+            <rect x="18" y="18" width="12" height="12" rx="3" fill="#D97745"/>
+          </svg>
+        </span>
+        <span class="brand-name">PC Builder <span class="eyebrow">by Dipak</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#build-pc" class="nav-link">Build a PC</a>
+        <a href="#laptops" class="nav-link">Laptops</a>
+        <a href="#enquire" class="nav-link">Ask for Help</a>
+        <a class="nav-whatsapp" href="https://wa.me/918420361178?text=Hi%20Dipak%2C%20I%20visited%20Ninefold%20and%20I%20need%20help%20choosing%20a%20PC%20or%20laptop." target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-3px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Honest PC & laptop advice for India</p>
+          <h1>Build the right computer.<br><span class="highlight">Without the confusion.</span></h1>
+          <p class="hero-lead">Tell me what you need, pick the parts that fit your budget, and I'll help you get it &mdash; personally. No jargon, no pressure.</p>
+          <div class="hero-actions">
+            <a href="#build-pc" class="btn btn-primary">Build a PC</a>
+            <a href="#laptops" class="btn btn-secondary">Find a Laptop</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item">
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span>Made for Indian budgets</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </span>
+              <span>Personal help on WhatsApp</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <span>Honest, no upselling</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card">
+            <div class="hero-card-top">
+              <span class="hc-dot"></span><span class="hc-dot"></span><span class="hc-dot"></span>
+              <span class="hc-title">Your build, your way</span>
+            </div>
+            <div class="hero-card-body">
+              <div class="hc-row">
+                <span class="hc-label">For</span>
+                <span class="hc-value">Gaming &amp; everyday use</span>
+              </div>
+              <div class="hc-row">
+                <span class="hc-label">Budget</span>
+                <span class="hc-value">Around ₹75,000</span>
+              </div>
+              <div class="hc-divider"></div>
+              <div class="hc-part"><span class="hc-part-icon">🧠</span><span>AMD Ryzen 5 5600</span></div>
+              <div class="hc-part"><span class="hc-part-icon">🎮</span><span>RTX 4060 8GB</span></div>
+              <div class="hc-part"><span class="hc-part-icon">⚡</span><span>16GB DDR4 RAM</span></div>
+              <div class="hc-part"><span class="hc-part-icon">📦</span><span>1TB NVMe SSD</span></div>
+              <div class="hc-total">
+                <span>Estimated total*</span>
+                <span class="hc-price">₹74,500*</span>
+              </div>
+              <div class="hc-cta-mock">Get this quote on WhatsApp &rarr;</div>
+              <p class="hc-price-note">*Example estimate. Prices are subject to change.</p>
+            </div>
+          </div>
+          <div class="hero-float hero-float-a">
+            <span class="float-emoji">💬</span>
+            <div>
+              <p class="float-title">"Which one is better for me?"</p>
+              <p class="float-sub">Just ask &mdash; I'll guide you.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,40 C180,90 360,0 540,40 C720,80 900,90 1080,50 C1260,10 1380,30 1440,50 L1440,90 L0,90 Z" fill="#FBF8F3"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="how-it-works">
+      <div class="container">
+        <p class="eyebrow eyebrow-center">How it works</p>
+        <h2 class="section-title">Three simple steps</h2>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Pick what you need</h3>
+            <p>Choose a ready-made package or build your own by selecting parts. Each option has a plain-language description.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>See your estimate</h3>
+            <p>Get a clear estimated price based on current Indian market rates. Prices may change with the market, and I’ll confirm the latest price on WhatsApp.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Chat with me on WhatsApp</h3>
+            <p>Send your selection to me directly. I'll confirm availability, suggest tweaks if needed, and help you buy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PC Builder -->
+    <section class="builder-section" id="build-pc">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Build your PC</p>
+            <h2 class="section-title">Pick your parts, see a live estimate</h2>
+            <p class="section-lead">Not sure what to pick? Start with a purpose below and we'll suggest a good combo. You can change anything.</p>
+          </div>
+        </div>
+
+        <!-- Purpose presets -->
+        <div class="purpose-bar">
+          <p class="purpose-label">What's this PC for?</p>
+          <div class="purpose-chips" id="purposeChips">
+            <button class="chip active" data-preset="everyday">Everyday &amp; Office</button>
+            <button class="chip" data-preset="student">Student</button>
+            <button class="chip" data-preset="gaming1080">Gaming (1080p)</button>
+            <button class="chip" data-preset="gaming1440">Gaming (1440p)</button>
+            <button class="chip" data-preset="creator">Editing &amp; Creative</button>
+          </div>
+        </div>
+
+        <div class="builder-layout">
+          <!-- Parts selection -->
+          <div class="parts-panel">
+            <div class="part-group" id="part-cpu">
+              <div class="part-group-header">
+                <div class="part-group-title">
+                  <span class="part-icon">🧠</span>
+                  <div>
+                    <h3>Processor (CPU)</h3>
+                    <p class="part-hint">The brain of your PC. Faster = smoother multitasking.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="option-list" id="options-cpu"></div>
+            </div>
+
+            <div class="part-group" id="part-gpu">
+              <div class="part-group-header">
+                <div class="part-group-title">
+                  <span class="part-icon">🎮</span>
+                  <div>
+                    <h3>Graphics Card (GPU)</h3>
+                    <p class="part-hint">Important for gaming, video editing, and 3D work. For office use, the built-in graphics is enough.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="option-list" id="options-gpu"></div>
+            </div>
+
+            <div class="part-group" id="part-ram">
+              <div class="part-group-header">
+                <div class="part-group-title">
+                  <span class="part-icon">⚡</span>
+                  <div>
+                    <h3>Memory (RAM)</h3>
+                    <p class="part-hint">Helps your PC handle many things at once. 16GB is the sweet spot for most people.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="option-list" id="options-ram"></div>
+            </div>
+
+            <div class="part-group" id="part-storage">
+              <div class="part-group-header">
+                <div class="part-group-title">
+                  <span class="part-icon">📦</span>
+                  <div>
+                    <h3>Storage (SSD)</h3>
+                    <p class="part-hint">Where your files and apps live. An SSD makes your PC feel fast.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="option-list" id="options-storage"></div>
+            </div>
+
+            <div class="part-group" id="part-motherboard">
+              <div class="part-group-header">
+                <div class="part-group-title">
+                  <span class="part-icon">🔌</span>
+                  <div>
+                    <h3>Motherboard</h3>
+                    <p class="part-hint">Connects everything together. We've filtered options that fit your processor.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="option-list" id="options-motherboard"></div>
+            </div>
+
+            <div class="part-group" id="part-psu">
+              <div class="part-group-header">
+                <div class="part-group-title">
+                  <span class="part-icon">🔋</span>
+                  <div>
+                    <h3>Power Supply (PSU)</h3>
+                    <p class="part-hint">Powers your system safely. A good PSU protects your parts.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="option-list" id="options-psu"></div>
+            </div>
+
+            <div class="part-group" id="part-case">
+              <div class="part-group-header">
+                <div class="part-group-title">
+                  <span class="part-icon">🖥️</span>
+                  <div>
+                    <h3>Cabinet (Case)</h3>
+                    <p class="part-hint">The box that holds everything. Pick one you like the look of.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="option-list" id="options-case"></div>
+            </div>
+          </div>
+
+          <!-- Summary -->
+          <div class="summary-panel">
+            <div class="summary-card" id="buildSummary">
+              <p class="summary-eyebrow">Your PC build</p>
+              <h3 class="summary-title">Build summary</h3>
+              <div class="summary-lines" id="summaryLines">
+                <!-- filled by JS -->
+              </div>
+              <div class="summary-divider"></div>
+              <div class="summary-total-row">
+                <span>Estimated total*</span>
+                <span class="summary-total-price" id="summaryTotal">₹0</span>
+              </div>
+              <p class="summary-note" id="buildPriceNote">* Estimated prices based on Indian market rates. <strong>Prices are subject to change</strong> due to live market fluctuations, availability, city, and offers. I’ll confirm the latest price on WhatsApp.</p>
+              <p class="price-updated" id="buildPriceUpdated">Checking live market rates...</p>
+              <button class="btn btn-primary btn-full" id="sendBuildWhatsapp">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                Get this quote on WhatsApp
+              </button>
+              <p class="summary-safe">You'll chat directly with Dipak. No bots.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Laptops -->
+    <section class="laptops-section" id="laptops">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <p class="eyebrow">Laptops</p>
+            <h2 class="section-title">Find the right laptop for you</h2>
+            <p class="section-lead">Choose your preferred brand and specs. You'll see a live estimated price, then send it to me on WhatsApp for the latest deal and availability.</p>
+          </div>
+          <div class="price-status" id="laptopPriceStatus" aria-live="polite">
+            <span class="price-status-dot"></span>
+            <span class="price-status-text">Fetching live market prices...</span>
+          </div>
+        </div>
+
+        <div class="laptop-finder">
+          <div class="laptop-form-card">
+            <h3 class="laptop-form-title">Choose your laptop specs</h3>
+            <p class="laptop-form-sub">Simple options. No confusing model numbers.</p>
+
+            <div class="laptop-form-grid">
+              <div class="field">
+                <label for="laptopBrand">Brand</label>
+                <select id="laptopBrand">
+                  <option value="hp">HP</option>
+                  <option value="dell">Dell</option>
+                  <option value="lenovo">Lenovo</option>
+                  <option value="asus">ASUS</option>
+                  <option value="acer">Acer</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="laptopCpu">Processor (CPU)</label>
+                <select id="laptopCpu">
+                  <option value="i3">Intel Core i3 (good for basics)</option>
+                  <option value="r3">AMD Ryzen 3 (good for basics)</option>
+                  <option value="i5" selected>Intel Core i5 (best for most people)</option>
+                  <option value="r5">AMD Ryzen 5 (best for most people)</option>
+                  <option value="i7">Intel Core i7 (heavy work)</option>
+                  <option value="r7">AMD Ryzen 7 (heavy work)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="laptopRam">RAM</label>
+                <select id="laptopRam">
+                  <option value="8">8GB (basic)</option>
+                  <option value="16" selected>16GB (recommended)</option>
+                  <option value="32">32GB (heavy multitasking)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="laptopStorage">Storage</label>
+                <select id="laptopStorage">
+                  <option value="512" selected>512GB SSD (good for most)</option>
+                  <option value="1tb">1TB SSD (more space)</option>
+                </select>
+              </div>
+
+              <div class="field laptop-field-full">
+                <label for="laptopUse">What will you use it for?</label>
+                <select id="laptopUse">
+                  <option value="Study / online classes">Study / online classes</option>
+                  <option value="Office / work from home" selected>Office / work from home</option>
+                  <option value="Programming / business">Programming / business</option>
+                  <option value="Gaming">Gaming</option>
+                  <option value="Video editing / creative work">Video editing / creative work</option>
+                  <option value="Everyday home use">Everyday home use</option>
+                </select>
+              </div>
+            </div>
+
+            <p class="laptop-form-hint">Tip: For most people, an i5/Ryzen 5 with 16GB RAM and 512GB SSD is the sweet spot.</p>
+          </div>
+
+          <div class="laptop-quote-card">
+            <p class="summary-eyebrow">Your laptop selection</p>
+            <h3 class="summary-title">Estimated quote</h3>
+
+            <div class="laptop-quote-lines">
+              <div class="summary-line">
+                <span class="summary-line-label">Brand</span>
+                <span class="summary-line-value" id="laptopQuoteBrand">HP</span>
+                <span class="summary-line-price"></span>
+              </div>
+              <div class="summary-line">
+                <span class="summary-line-label">Processor</span>
+                <span class="summary-line-value" id="laptopQuoteCpu">Intel Core i5</span>
+                <span class="summary-line-price"></span>
+              </div>
+              <div class="summary-line">
+                <span class="summary-line-label">RAM</span>
+                <span class="summary-line-value" id="laptopQuoteRam">16GB</span>
+                <span class="summary-line-price"></span>
+              </div>
+              <div class="summary-line">
+                <span class="summary-line-label">Storage</span>
+                <span class="summary-line-value" id="laptopQuoteStorage">512GB SSD</span>
+                <span class="summary-line-price"></span>
+              </div>
+              <div class="summary-line">
+                <span class="summary-line-label">Use</span>
+                <span class="summary-line-value" id="laptopQuoteUse">Office / work from home</span>
+                <span class="summary-line-price"></span>
+              </div>
+            </div>
+
+            <div class="summary-divider"></div>
+            <div class="summary-total-row">
+              <span>Estimated price</span>
+              <span class="summary-total-price" id="laptopQuotePrice">₹0</span>
+            </div>
+            <p class="summary-note" id="laptopPriceNote">* Estimated price based on current Indian market trends. <strong>Prices are subject to change</strong> depending on availability, offers, city, and live market rates. I’ll confirm the latest price on WhatsApp.</p>
+            <p class="price-updated" id="laptopPriceUpdated">Price source: live market estimate</p>
+
+            <button class="btn btn-primary btn-full" id="sendLaptopWhatsapp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              Get this quote on WhatsApp
+            </button>
+            <p class="summary-safe">You'll chat directly with Dipak. No bots.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enquiry / Custom -->
+    <section class="enquiry-section" id="enquire">
+      <div class="container enquiry-layout">
+        <div class="enquiry-copy">
+          <p class="eyebrow">Not sure what to buy?</p>
+          <h2 class="section-title">Tell me what you need. I'll do the thinking.</h2>
+          <p class="section-lead">Just share a few details and I'll suggest the right PC or laptop for your budget. No technical knowledge needed.</p>
+          <div class="enquiry-points">
+            <div class="enquiry-point">
+              <span class="ep-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <p class="ep-title">Honest recommendation</p>
+                <p class="ep-text">I'll tell you what you actually need, not the most expensive option.</p>
+              </div>
+            </div>
+            <div class="enquiry-point">
+              <span class="ep-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </span>
+              <div>
+                <p class="ep-title">Works with your budget</p>
+                <p class="ep-text">Whether it's ₹30,000 or ₹2,00,000, I'll find the best value for you.</p>
+              </div>
+            </div>
+            <div class="enquiry-point">
+              <span class="ep-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <div>
+                <p class="ep-title">Personal support</p>
+                <p class="ep-text">You talk to me directly on WhatsApp. I'll help you from choice to purchase.</p>
+              </div>
+            </div>
+          </div>
+          <div class="enquiry-contact-card">
+            <p class="ecc-label">Prefer to just message?</p>
+            <a class="ecc-number" href="https://wa.me/918420361178?text=Hi%20Dipak%2C%20I%20need%20help%20choosing%20a%20PC%20or%20laptop." target="_blank" rel="noopener">
+              <span class="ecc-wa-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              </span>
+              <span class="ecc-number-text">+91 84203 61178</span>
+            </a>
+            <p class="ecc-sub">Tap to open WhatsApp</p>
+          </div>
+        </div>
+
+        <div class="enquiry-form-wrap">
+          <form class="enquiry-form" id="enquiryForm" novalidate>
+            <h3 class="form-title">Quick enquiry</h3>
+            <p class="form-sub">Takes less than a minute.</p>
+
+            <div class="field">
+              <label for="custName">Your name</label>
+              <input type="text" id="custName" name="custName" placeholder="e.g. Rahul" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <label for="needType">What are you looking for?</label>
+              <select id="needType" name="needType">
+                <option value="A custom PC">A custom PC</option>
+                <option value="A laptop">A laptop</option>
+                <option value="Not sure yet">Not sure yet / need advice</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="usage">What will you use it for?</label>
+              <select id="usage" name="usage">
+                <option value="Everyday use / office work">Everyday use / office work</option>
+                <option value="Study / online classes">Study / online classes</option>
+                <option value="Gaming">Gaming</option>
+                <option value="Video editing / creative work">Video editing / creative work</option>
+                <option value="Programming / software work">Programming / software work</option>
+                <option value="Business / shop / billing">Business / shop / billing</option>
+                <option value="Mixed use">A bit of everything</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="budget">Your budget (approx.)</label>
+              <select id="budget" name="budget">
+                <option value="Under ₹35,000">Under ₹35,000</option>
+                <option value="₹35,000 - ₹50,000">₹35,000 - ₹50,000</option>
+                <option value="₹50,000 - ₹70,000">₹50,000 - ₹70,000</option>
+                <option value="₹70,000 - ₹1,00,000">₹70,000 - ₹1,00,000</option>
+                <option value="₹1,00,000 - ₹1,50,000">₹1,00,000 - ₹1,50,000</option>
+                <option value="Above ₹1,50,000">Above ₹1,50,000</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="extra">Anything else I should know? <span class="optional">(optional)</span></label>
+              <textarea id="extra" name="extra" rows="3" placeholder="e.g. I need it for GTA 5, or I prefer a laptop with a big screen..."></textarea>
+            </div>
+
+            <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              Send enquiry on WhatsApp
+            </button>
+            <p class="form-note">This will open WhatsApp with your details filled in. You just press send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why PC Builder -->
+    <section class="why-section">
+      <div class="container">
+        <p class="eyebrow eyebrow-center">Why PC Builder</p>
+        <h2 class="section-title">A friendly local guide, online</h2>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3>Plain language</h3>
+            <p>No confusing specs. I explain what matters in simple terms so you can decide with confidence.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg>
+            </div>
+            <h3>Built for Indian prices</h3>
+            <p>Recommendations and estimates are based on what actually makes sense in the Indian market.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3>One person, real help</h3>
+            <p>You're not talking to a call center. You get personal guidance from Dipak, from start to finish.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+      <div class="container faq-layout">
+        <div class="faq-header">
+          <p class="eyebrow">Common questions</p>
+          <h2 class="section-title">A few things you might be wondering</h2>
+          <p class="section-lead">Still have a question? Just message me on WhatsApp.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Is this an online store?</summary>
+            <div class="faq-answer"><p>No. PC Builder helps you choose the right PC or laptop. When you're ready, you send your selection to me on WhatsApp and I'll guide you on the best way to buy it.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Are the prices exact?</summary>
+            <div class="faq-answer"><p>They are close estimates based on common Indian market rates. Prices can change depending on availability, offers, and your city. I'll confirm the latest price when we chat.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>I don't know anything about computers. Can you still help?</summary>
+            <div class="faq-answer"><p>Absolutely. That's exactly who this is for. Just tell me what you want to do (study, gaming, office work, etc.) and your budget, and I'll recommend the right option in simple words.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Can I ask for a custom build not shown here?</summary>
+            <div class="faq-answer"><p>Yes. Use the enquiry form or message me directly on WhatsApp with your budget and needs. I can suggest a custom build for any purpose.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Do you help after the purchase?</summary>
+            <div class="faq-answer"><p>Yes. I'll help you with basic guidance on setup and any questions you have after you get your PC or laptop.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="12" height="12" rx="3" fill="#7FC9A8"/>
+              <rect x="18" y="2" width="12" height="12" rx="3" fill="#7FC9A8" fill-opacity="0.35"/>
+              <rect x="2" y="18" width="12" height="12" rx="3" fill="#7FC9A8" fill-opacity="0.35"/>
+              <rect x="18" y="18" width="12" height="12" rx="3" fill="#F0A07A"/>
+            </svg>
+          </span>
+          
+        </div>
+     
+        <p class="footer-author">Created by <strong>Dipak Chakraborty</strong></p>
+      </div>
+      <div class="footer-links">
+        <p class="footer-heading">Explore</p>
+        <a href="#build-pc">Build a PC</a>
+        <a href="#laptops">Laptops</a>
+        <a href="#enquire">Ask for Help</a>
+      </div>
+      <div class="footer-contact">
+        <p class="footer-heading">Contact</p>
+        <a class="footer-wa" href="https://wa.me/918420361178?text=Hi%20Dipak%2C%20I%20visited%20Ninefold%20and%20need%20help." target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          <span>+91 84203 61178</span>
+        </a>
+        <p class="footer-small">WhatsApp is the fastest way to reach me.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footerYear"></span> Ninefold. All rights reserved.</p>
+      <p>Made with care in India.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky CTA -->
+  <div class="mobile-cta" id="mobileCta">
+    <a class="mobile-cta-btn" href="https://wa.me/918420361178?text=Hi%20Dipak%2C%20I%20need%20help%20choosing%20a%20PC%20or%20laptop." target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      <span>Chat with Dipak on WhatsApp</span>
+    </a>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
